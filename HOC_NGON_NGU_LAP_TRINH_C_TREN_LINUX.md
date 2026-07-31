@@ -4,30 +4,30 @@
 
 ## Mục lục
 
-1. Compiler với GCC và G++
-2. Cấu trúc một chương trình C, kiểu dữ liệu, biến, toán tử
-3. Xuất/nhập dữ liệu
-4. Cấu trúc điều khiển (rẽ nhánh, vòng lặp)
-5. Mảng (Array)
-6. Chuỗi (String) trong C
-7. Con trỏ (Pointer)
-8. Truyền tham số và truyền đối số cho hàm
-9. Cấp phát bộ nhớ động (Dynamic Memory)
-10. Struct, Union, Enum, Typedef
-11. Làm việc với File trong C
-12. Liên kết tĩnh và liên kết động
-13. Makefile cơ bản
-14. Debug với `gdb` và kiểm tra lỗi bộ nhớ với `valgrind`
-15. Cross-compile — biên dịch cho kiến trúc khác
-16. Thao tác bit (Bitwise Operations) — nền tảng bắt buộc cho lập trình driver
-17. Duyệt thư mục và lấy thông tin file (`stat`, `opendir`/`readdir`)
-18. Cấp phát bộ nhớ nâng cao: `mmap`
-19. Tiến trình (Process): `fork`, `exec`, `wait`, zombie process
-20. I/O mức thấp: file descriptor và system call (nền tảng giao tiếp với driver)
-21. I/O multiplexing: `poll`, `select`, `epoll`
-22. Lập trình đa luồng (`pthread`): tạo, join, mutex, condition variable, race condition, deadlock
-23. Giao tiếp liên tiến trình (IPC): Pipe, FIFO, Message Queue, Shared Memory, Semaphore
-24. Xử lý tín hiệu (Signal Handling)
+1. [Compiler với GCC và G++](#1-compiler-với-gcc-và-g)
+2. [Cấu trúc một chương trình C, kiểu dữ liệu, biến, toán tử](#2-cấu-trúc-một-chương-trình-c-kiểu-dữ-liệu-biến-toán-tử)
+3. [Xuất-nhập dữ liệu](#3-xuất-nhập-dữ-liệu)
+4. [Cấu trúc điều khiển (rẽ nhánh, vòng lặp)](#4-cấu-trúc-điều-khiển-rẽ-nhánh-vòng-lặp)
+5. [Mảng (Array)](#5-mảng-array)
+6. [Chuỗi (String) trong C](#6-chuỗi-string-trong-c)
+7. [Con trỏ (Pointer)](#7-con-trỏ-pointer)
+8. [Truyền tham số và truyền đối số cho hàm](#8-truyền-tham-số-và-truyền-đối-số-cho-hàm)
+9. [Cấp phát bộ nhớ động (Dynamic Memory)](#9-cấp-phát-bộ-nhớ-động-dynamic-memory)
+10. [Struct, Union, Enum, Typedef](#10-struct-union-enum-typedef)
+11. [Làm việc với File trong C](#11-làm-việc-với-file-trong-c)
+12. [Liên kết tĩnh và liên kết động](#12-liên-kết-tĩnh-và-liên-kết-động)
+13. [Makefile cơ bản](#13-makefile-cơ-bản)
+14. [Debug với `gdb` và kiểm tra lỗi bộ nhớ với `valgrind`](#14-debug-với-gdb-và-kiểm-tra-lỗi-bộ-nhớ-với-valgrind)
+15. [Cross-compile-biên dịch cho kiến trúc khác](#15-cross-compile-biên-dịch-cho-kiến-trúc-khác)
+16. [Thao tác bit (Bitwise Operations) — nền tảng bắt buộc cho lập trình driver](#16-thao-tác-bit-bitwise-operations--nền-tảng-bắt-buộc-cho-lập-trình-driver)
+17. [Duyệt thư mục và lấy thông tin file (`stat`, `opendir`/`readdir`)](#17-duyệt-thư-mục-và-lấy-thông-tin-file-stat-opendirreaddir)
+18. [Cấp phát bộ nhớ nâng cao: `mmap`](#18-cấp-phát-bộ-nhớ-nâng-cao-mmap)
+19. [Tiến trình (Process): `fork`, `exec`, `wait`, zombie process](#19-tiến-trình-process-fork-exec-wait-zombie-process)
+20. [I/O mức thấp: file descriptor và system call (nền tảng giao tiếp với driver)](#20-io-mức-thấp-file-descriptor-và-system-call-nền-tảng-giao-tiếp-với-driver)
+21. [I/O multiplexing: `poll`, `select`, `epoll`](#21-io-multiplexing-poll-select-epoll)
+22. [Lập trình đa luồng (`pthread`): tạo, join, mutex, condition variable, race condition, deadlock](#22-lập-trình-đa-luồng-pthread-tạo-join-mutex-condition-variable-race-condition-deadlock)
+23. [Giao tiếp liên tiến trình (IPC): Pipe, FIFO, Message Queue, Shared Memory, Semaphore](#23-giao-tiếp-liên-tiến-trình-ipc-pipe-fifo-message-queue-shared-memory-semaphore)
+24. [Xử lý tín hiệu (Signal Handling)](#24-xử-lý-tín-hiệu-signal-handling)
 
 ---
 
@@ -174,7 +174,7 @@ const int MAX = 100; // hằng số, không thể gán lại giá trị sau khi 
 
 ---
 
-## 3. Xuất/nhập dữ liệu
+## 3. Xuất-nhập dữ liệu
 
 ### 3.1. Xuất dữ liệu ra màn hình
 
@@ -1559,7 +1559,7 @@ Cố tình viết 2 chương trình lỗi rồi tự debug bằng đúng 2 công
 
 ---
 
-## 15. Cross-compile — biên dịch cho kiến trúc khác (định hướng embedded)
+## 15. Cross-compile-biên dịch cho kiến trúc khác
 
 Khi phát triển cho thiết bị nhúng như Raspberry Pi, đôi khi cần biên dịch chương trình **trên máy Ubuntu (x86_64)** nhưng để **chạy trên board có kiến trúc CPU khác** (ví dụ ARM của Raspberry Pi) — gọi là biên dịch chéo (cross-compile), thay vì biên dịch trực tiếp trên board (thường chậm hơn nhiều vì board yếu hơn PC).
 
@@ -2500,40 +2500,3 @@ kill(pid_con, SIGTERM);   // gui yeu cau ket thuc "lich su" toi tien trinh co PI
 ```
 
 > Kết hợp `fork()` (mục 19) + `sigaction(SIGCHLD, ...)` là mẫu hình rất phổ biến trong các chương trình dạng server tự quản lý nhiều tiến trình con: cha không cần gọi `wait()` chặn liên tục, mà chỉ cần xử lý signal `SIGCHLD` để biết khi nào có con kết thúc và "dọn dẹp" (tránh zombie, xem lại mục 19.4) đúng lúc.
-
-
-## Tổng kết — checklist kiến thức C cho trình độ Fresher trên Linux
-
-### Phần nền tảng (Level 0 — C cơ bản đến nâng cao)
-
-- [x] Biên dịch (`gcc`, `-c`, `-o`, `-Wall -Wextra`, header, `-I`)
-- [x] Xuất/nhập dữ liệu (`printf`, `puts`, `putchar`, `scanf`, `fgets`, `sscanf`)
-- [x] Cấu trúc điều khiển (`if/else`, `switch`, `for`, `while`, `do-while`, `break`/`continue`)
-- [x] Mảng 1 chiều, nhiều chiều, mảng truyền cho hàm
-- [x] Chuỗi và các hàm `<string.h>`
-- [x] Con trỏ (cơ bản, con trỏ và mảng, con trỏ tới con trỏ, con trỏ hàm, callback thực sự, `void *`)
-- [x] Truyền tham số/đối số (giá trị, địa chỉ, command line `argc`/`argv`)
-- [x] Cấp phát bộ nhớ động (`malloc`/`calloc`/`realloc`/`free`) và các lỗi thường gặp
-- [x] Struct, union, enum, typedef
-- [x] Làm việc với file qua thư viện chuẩn (`fopen`, `fprintf`, `fgets`, `fread`, `fwrite`, `fclose`)
-- [x] Thư viện tĩnh (`.a`) và thư viện động (`.so`), `ldd`/`nm`, `soname`/`rpath`
-- [x] Makefile
-- [x] Debug (`gdb` kể cả `watch`) và kiểm tra lỗi bộ nhớ (`valgrind`)
-- [x] Cross-compile cơ bản (ARM32/ARM64, `-static`, kiểm tra ELF bằng `file`/`readelf`, chạy thử bằng QEMU, deploy lên board thật)
-- [x] Thao tác bit (set/clear/toggle/check bit, bitmask, bit-field) — mục 16
-- [x] Duyệt thư mục và lấy thông tin file (`stat`, `opendir`/`readdir`) — mục 17
-- [x] Cấp phát bộ nhớ nâng cao (`mmap`, kể cả ứng dụng truy cập thanh ghi qua `/dev/mem`) — mục 18
-
-### Phần lập trình hệ thống Linux (Level 1 — nền tảng của mọi driver)
-
-- [x] Tiến trình: `fork`, họ `exec`, `wait`/`waitpid`, zombie process, orphan process — mục 19
-- [x] I/O mức thấp: file descriptor, `open`/`read`/`write`/`close`, `lseek`, `fcntl`, `ioctl` — mục 20
-- [x] I/O multiplexing: `select`, `poll`, `epoll` — mục 21
-- [x] Lập trình đa luồng: `pthread_create`/`join`, `mutex`, `condition variable`, race condition, deadlock — mục 22
-- [x] IPC: pipe, FIFO, message queue, shared memory, semaphore — mục 23
-- [x] Xử lý tín hiệu (signal): `sigaction`, các signal thường gặp, async-signal-safe — mục 24
-- [x] Công cụ debug hệ thống bổ sung: `strace`, `ltrace` (xem tài liệu `CAC_LENH_TERMINAL_CO_BAN_TREN_LINUX.md`, mục 34)
-
-> Phần "Level 1" (mục 19–24) là nền tảng bắt buộc trước khi học viết kernel module/character device driver thật sự — đặc biệt là mục 20 (`ioctl`, file descriptor) vì đây chính là API mà driver expose ra cho user-space.
-
-Với checklist trên, kiến thức đã đủ ở mức **Fresher/Junior C trên Linux**. Các bước tiếp theo tự nhiên sau khi vững phần này (không thuộc phạm vi tài liệu) sẽ là: lập trình đa tiến trình/đa luồng (`fork`, `pthread`), lập trình socket, gọi system call trực tiếp, và viết driver/character device — đúng với hướng đang học Embedded Linux/Yocto.
