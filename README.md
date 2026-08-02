@@ -72,6 +72,16 @@ Sau khi nắm 2 nền tảng trên thì học lập trình C cơ bản trên Lin
 
 [Học Makefile tại đây](./MakeFile_CMake/README.md)
 
+## Học về các toolchain `Cross-compile`
+
+Đây là công cụ quan trọng để chuẩn bị cho việc biên dịch chéo. Biên dịch 1 chương trình từ máy host sang máy target
+
+Trước khi bắt đầu học cần [Xem khi nào dùng thư viện động/tĩnh tại đây](./KHI_NAO_DUNG_THU_VIEN_TINH_DONG.md)
+
+Sau đó đi vào bài học
+
+[Học Cross-compile toolchain tại đây](./CROSS_COMPILE_TOOLCHAIN_VA_SYSROOT.md)
+
 ## Biên dịch chéo 1 chương trình từ máy Host sang máy target
 
 Sau quá trình học code C, học Makefile thì đã có thể code 1 chương trình C và biên dịch chéo nó từ máy host sang máy target

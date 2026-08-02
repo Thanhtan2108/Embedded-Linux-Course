@@ -1382,6 +1382,8 @@ sudo ldconfig
 
 ### So sánh liên kết tĩnh và liên kết động
 
+[Xem khi nào dùng thư viện động/tĩnh tại đây](./KHI_NAO_DUNG_THU_VIEN_TINH_DONG.md)
+
 | Tiêu chí | Liên kết tĩnh (`.a`) | Liên kết động (`.so`) |
 | --- | --- | --- |
 | Thời điểm liên kết | Lúc biên dịch (compile time) | Lúc chạy chương trình (runtime) |
