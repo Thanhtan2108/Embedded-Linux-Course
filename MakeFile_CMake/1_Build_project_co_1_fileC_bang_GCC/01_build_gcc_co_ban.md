@@ -48,7 +48,7 @@ Có thể xem riêng từng bước bằng các cờ:
 gcc -E main.c -o main.i     # chi tien xu ly
 gcc -S main.i -o main.s     # chi bien dich sang assembly
 gcc -c main.s -o main.o     # chi hop dich sang file object
-gcc main.o -o main          # chi lien ket
+gcc main.o -o main       # chi lien ket
 ```
 
 Cách rút gọn `gcc main.c -o main` sẽ tự động chạy đủ cả 4 bước này.
