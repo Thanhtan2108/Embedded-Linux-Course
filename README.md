@@ -89,3 +89,17 @@ Sau quá trình học code C, học Makefile thì đã có thể code 1 chương
 [Học quá trình code và biên dịch chéo tại đây](./CROSS_COMPILER_AND_MAKEFILE_AND_RUN_ON_PI.md)
 
 [Xem lại quá trình biên dịch chéo cho đa kiến trúc trong quá trình học Makefile tại đây](./MakeFile/10_Makefile_Da_Kien_Truc_Ket_Hop_QEMU/10_makefile_multi_arch_qemu.md)
+
+## Học U-Boot - Bootloader
+
+Cần hiểu về U-Boot trên Linux
+
+[Xem tại đây](./Uboot_In_Linux.md)
+
+## Học Build Image
+
+[Xem tại đây](./)
+
+## Học Yocto Project
+
+[Xem tại đây](./Yocto_Project/README.md)
