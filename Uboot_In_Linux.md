@@ -366,3 +366,5 @@ Ctrl + A, sau đó nhấn X
 | `qemu-system-arm: -kernel u-boot: No such file or directory` | Sai đường dẫn | Kiểm tra đang đứng trong thư mục `/u-boot` chưa? |
 | `Could not open 'u-boot'` | File không tồn tại | Chạy `ls -l u-boot` để kiểm tra |
 | Màn hình trắng, không thấy gì | Quên tham số `-nographic` | Thêm `-nographic -serial mon:stdio` |
+
+[Folder nguồn khi thực hành](./u-boot/)
